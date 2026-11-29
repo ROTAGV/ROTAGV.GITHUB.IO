@@ -1,16 +1,16 @@
 {
-  "versionCode": 173,
-  "versionName": "0.1.73",
-  "apkUrl": "https://media.githubusercontent.com/media/marlondouglas/luna-neural-space/12c3d5bd83433f347dea0478f3809a5bd7114d39/release-assets/v0.1.73/rota-gv-0.1.73-mobile.apk",
-  "sha256": "374f4f2b5a9f12227a9ce62bdf74dc5ab205431fb020325a02c7c6acd1b9e380",
-  "apkSize": 352705011,
+  "versionCode": 176,
+  "versionName": "0.1.76",
+  "apkUrl": "https://github.com/marlondouglas/luna-neural-space/releases/download/v0.1.76/rota-gv-0.1.76-mobile.apk",
+  "sha256": "561c1f0a17dd8f4c0a46e46eaee8940d7fe3d4dfd14192acbc4018b10944b5e8",
+  "apkSize": 427981009,
   "minSdk": 26,
   "channel": "stable",
   "releaseNotes": [
-    "Projeção visual de ganhos por hora, sem lançamento financeiro automático.",
-    "Ganhos reais registrados por plataforma substituem a projeção do período sem duplicação.",
-    "Botão de privacidade para ocultar os valores financeiros do painel.",
-    "Correções de navegação e mapa; APK assinado com o certificado original do ROTA GV."
+    "Visual novo: tema escuro limpo, fonte Inter, cards planos e botões sólidos, sem brilhos neon.",
+    "Inclui o trabalho que estava só no notebook: temas visuais, recibos, voz e recuperação do mapa.",
+    "Calendário do painel não corta mais a última semana.",
+    "APK assinado com o certificado original do ROTA GV."
   ],
   "validationStatus": "physical-validation-pending"
 }
