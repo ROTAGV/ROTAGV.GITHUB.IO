@@ -1,16 +1,1 @@
-{
-  "versionCode": 176,
-  "versionName": "0.1.76",
-  "apkUrl": "https://github.com/marlondouglas/luna-neural-space/releases/download/v0.1.76/rota-gv-0.1.76-car.apk",
-  "sha256": "abb7d6577c0315ee79c06877d860ad3a5f9ee3230a0a4ca5ff7b4ef5633d979b",
-  "apkSize": 335604500,
-  "minSdk": 26,
-  "channel": "stable",
-  "releaseNotes": [
-    "Visual novo: tema escuro limpo, fonte Inter, cards planos e botões sólidos, sem brilhos neon.",
-    "Inclui o trabalho que estava só no notebook: temas visuais, recibos, voz e recuperação do mapa.",
-    "Calendário do painel não corta mais a última semana.",
-    "APK assinado com o certificado original do ROTA GV."
-  ],
-  "validationStatus": "physical-validation-pending"
-}
+{"versionCode":177,"versionName":"0.1.77","apkUrl":"https://apkvault.io/api/v1/store/apps/rota-gv/download","sha256":"f52a4b0240de8922d2f866c3f1652ba5d15519211e907c63f4a742c6c691c71e","apkSize":70481589,"minSdk":26,"channel":"stable"}
